@@ -1,0 +1,12 @@
+{
+  "name": "PDF Fusion",
+  "short_name": "PDF Fusion",
+  "description": "Ferramentas de PDF e Office que funcionam no navegador: organizar, otimizar, converter, editar, assinar e proteger.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f4f5",
+  "theme_color": "#e5322d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
